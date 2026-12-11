@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-website",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio website with Admin Panel (Netlify Functions + Netlify Blobs)",
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  }
+}

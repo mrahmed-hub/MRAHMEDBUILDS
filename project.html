@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project | Portfolio</title>
+  <meta name="description" content="Project details: the challenge, the solution, the tools used and the result.">
+  <meta name="theme-color" content="#07080d">
+  
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Project | Portfolio">
+  <meta property="og:description" content="Project details: the challenge, the solution, the tools used and the result.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    setTimeout(function () { if (!window.__siteReady) document.documentElement.classList.remove('js'); }, 6000);
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    // Colour theme chosen in the Admin Panel ("custom" = your own colours), remembered so the page never flashes the wrong colours
+    window.__palette = function (id, ct) {
+      var r = document.documentElement, st = r.style, K = ['p1', 'p2', 'p3', 'p1-dark', 'p2-dark', 'd-bg', 'd-bg2', 'l-bg', 'on-accent-d', 'on-accent-l'];
+      K.forEach(function (k) { st.removeProperty('--' + k); });
+      r.setAttribute('data-palette', id || 'slate-purple');
+      if (id !== 'custom' || !ct) return;
+      function rgb(h) { h = String(h || '').replace('#', ''); if (h.length === 3) h = h.replace(/./g, '$&$&'); var n = parseInt(h, 16); return h.length !== 6 || isNaN(n) ? null : [n >> 16 & 255, n >> 8 & 255, n & 255]; }
+      function lum(c) { return (0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]) / 255; }
+      function hex(c) { return '#' + c.map(function (x) { return ('0' + Math.round(x).toString(16)).slice(-2); }).join(''); }
+      function dark(h) { var c = rgb(h); if (!c) return h; while (lum(c) > 0.42) c = c.map(function (x) { return x * 0.85; }); return hex(c); }
+      function on(a, b) { var x = rgb(a), y = rgb(b); return x && y && (lum(x) + lum(y)) / 2 > 0.6 ? '#0b0b0b' : '#ffffff'; }
+      var v = { p1: ct.p1, p2: ct.p2, p3: ct.p3, 'd-bg': ct.bg, 'd-bg2': ct.bg2, 'l-bg': ct.lbg, 'p1-dark': dark(ct.p1), 'p2-dark': dark(ct.p2) };
+      v['on-accent-d'] = on(ct.p1, ct.p2); v['on-accent-l'] = on(v['p1-dark'], v['p2-dark']);
+      for (var k in v) if (rgb(v[k])) st.setProperty('--' + k, v[k]);
+    };
+    try { var pl = localStorage.getItem('sitePalette'); if (pl) window.__palette(pl, JSON.parse(localStorage.getItem('siteCustomTheme') || 'null')); } catch (e) {}
+  </script>
+</head>
+<body class="case-page" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="nav is-scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo"><span data-c="settings.logoText">Ahmed</span><span>.</span></a>
+      <nav class="nav__links" id="navLinks" aria-label="Main menu">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#projects" class="active">Projects</a>
+        <a href="index.html#testimonials">Reviews</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch dark / light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a href="index.html#contact" class="btn btn--primary btn--sm nav__cta">Hire Me</a>
+        <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="caseRoot" class="case-loading" aria-live="polite"><p class="case-loading__text">Loading project…</p></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo"><span data-c="settings.logoText">Ahmed</span><span>.</span></a>
+        <p data-c="footer.text">Web developer &amp; project maker. Websites and spreadsheet projects that help businesses grow.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer menu">
+        <a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#services">Services</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> Ahmed. All rights reserved.</span>
+        <a href="#top" class="footer__top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="wa-widget" id="waWidget">
+    <div class="wa-chat" id="waChat" role="dialog" aria-label="WhatsApp chat" hidden>
+      <div class="wa-chat__head">
+        <img src="assets/img/profile.svg" alt="" width="40" height="40" data-c-src="images.profile">
+        <div><strong data-c="home.name">Ahmed</strong><span><i></i> Web Developer &amp; Designer</span></div>
+        <button class="wa-chat__close" id="waClose" aria-label="Close chat">×</button>
+      </div>
+      <div class="wa-chat__body">
+        <p class="wa-chat__bubble">Hi there! 👋<br>Have a project in mind? Send me a message on WhatsApp.</p>
+      </div>
+      <button class="wa-chat__start" data-whatsapp>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
+        Start chat
+      </button>
+    </div>
+    <button class="wa-fab" id="waFab" aria-label="Chat on WhatsApp" aria-expanded="false" aria-controls="waChat">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+    </button>
+  </div>
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="js/media-links.js" defer></script>
+  <script src="js/logo.js" defer></script>
+  <script src="js/content-default.js" defer></script>
+  <script src="js/site-content.js" defer></script>
+  <script src="js/case-study.js" defer></script>
+  <script src="js/project-page.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Shown only if the page was opened from inside the zip without extracting (design files missing) -->
+  <div id="unzipNotice" style="display:none;position:fixed;inset:0;z-index:99999;background:#0d0f18;color:#eef0ff;font:17px/1.6 Segoe UI,Arial,sans-serif;padding:24px;overflow:auto">
+    <div style="max-width:620px;margin:8vh auto;background:#161a2b;border:1px solid #2c3150;border-radius:18px;padding:30px">
+      <div style="font-size:40px;line-height:1">📦</div>
+      <h1 style="font-size:26px;margin:12px 0 10px">Please extract (unzip) the zip file first</h1>
+      <p style="margin:0 0 14px;color:#c2c6e0">This page was opened from <b>inside</b> the zip file, so the design, pictures and scripts next to it cannot be loaded.</p>
+      <ol style="margin:0 0 16px;padding-left:22px">
+        <li>Close this page.</li>
+        <li><b>Windows:</b> right-click the zip file &rarr; <b>Extract All&hellip;</b> &rarr; <b>Extract</b>.<br><b>Mac:</b> double-click the zip file.</li>
+        <li>Open the new (extracted) folder and open the file again from there.</li>
+      </ol>
+      <p style="margin:0;padding:12px 14px;border-radius:12px;background:#1f2440;color:#c2c6e0">Roman Urdu: Pehle zip ko <b>Extract All</b> karein (right-click &rarr; Extract All). Phir extract hone wale folder se file kholein. Zip ke andar se seedha kholne par design aur Admin Panel kaam nahi karte.</p>
+    </div>
+  </div>
+  <script>
+    (function () {
+      if (location.protocol !== 'file:') return;
+      function check() {
+        var bg = getComputedStyle(document.body).backgroundColor;
+        if (bg === 'rgba(0, 0, 0, 0)' || bg === 'transparent') document.getElementById('unzipNotice').style.display = 'block';
+      }
+      if (document.readyState === 'complete') setTimeout(check, 300);
+      else window.addEventListener('load', function () { setTimeout(check, 300); });
+    })();
+  </script>
+</body>
+</html>

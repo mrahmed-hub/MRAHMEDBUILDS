@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "updatedAt": null,
+  "settings": {
+    "theme": "slate-purple",
+    "customTheme": {
+      "p1": "#7c5cff",
+      "p2": "#22d3ee",
+      "p3": "#ff4fa3",
+      "bg": "#07080d",
+      "bg2": "#0d0f18",
+      "lbg": "#f4f5fb"
+    },
+    "logoMode": "theme",
+    "logoTop": "MR",
+    "logoMiddle": "Ahmed",
+    "logoBottom": "Build",
+    "logoImage": "",
+    "siteTitle": "Ahmed | Web Developer & Project Maker",
+    "metaDescription": "Ahmed is a web developer and project maker. He builds fast, modern websites and practical spreadsheet projects for shops and small businesses: stock trackers, udhar (khata) books, billing sheets and more.",
+    "logoText": "Ahmed"
+  },
+  "images": {
+    "profile": "assets/img/profile.svg",
+    "heroAvatar": "assets/img/ahmed-3d.webp",
+    "ogImage": "assets/img/og-image.jpg"
+  },
+  "home": {
+    "available": true,
+    "availableText": "Available for work",
+    "hello": "Hi, I'm",
+    "name": "Ahmed",
+    "titleStatic": "Web Developer &",
+    "rotatingWords": [
+      "Project Maker",
+      "Website Builder",
+      "Spreadsheet Builder"
+    ],
+    "intro": "I build fast, modern websites and practical spreadsheet projects that make small businesses easier to run, from a shop's udhar khata to a medical store's stock and expiry tracker.",
+    "buttonPrimary": "Hire Me",
+    "buttonSecondary": "View My Work",
+    "techChips": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Excel",
+      "Google Sheets"
+    ],
+    "profileRole": "Web Developer & Project Maker",
+    "location": "Remote · Worldwide",
+    "featuredTitle": "Featured work",
+    "featuredSubtitle": "A few recent projects I am proud of.",
+    "heroVisual": "avatar",
+    "avatarHello": "",
+    "avatarName": "MR AHMED",
+    "headMove": true,
+    "neckLine": ""
+  },
+  "about": {
+    "title": "I build websites and tools",
+    "titleAccent": "that make work easier.",
+    "lead": "I'm Ahmed, a web developer and project maker. I build modern, fast websites and simple spreadsheet projects that help shops and small businesses keep their work in order.",
+    "text": "My background is technology and problem solving. I worked hands-on in IT, studied computer science, and now build complete websites and business tools. I help shops, clinics and small businesses look professional online and replace paper registers with simple digital records.",
+    "info": [
+      {
+        "label": "Name",
+        "value": "Ahmed"
+      },
+      {
+        "label": "Role",
+        "value": "Web Developer & Project Maker"
+      },
+      {
+        "label": "Works",
+        "value": "Remote · Worldwide"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Urdu, Hungarian"
+      }
+    ],
+    "badgeYears": "5",
+    "badgeYearsText": "Years of experience",
+    "badgeClients": "50+",
+    "badgeClientsText": "happy clients",
+    "cvFile": "assets/cv/Ahmed-CV.pdf",
+    "stats": [
+      {
+        "value": "5",
+        "suffix": "+",
+        "label": "Years experience"
+      },
+      {
+        "value": "50",
+        "suffix": "+",
+        "label": "Happy clients"
+      },
+      {
+        "value": "300",
+        "suffix": "+",
+        "label": "Projects done"
+      },
+      {
+        "value": "4.9",
+        "suffix": "/5",
+        "label": "Client rating"
+      }
+    ],
+    "journey": [
+      {
+        "tag": "Tech",
+        "title": "Into the world of IT",
+        "text": "Hands-on work with computers and systems taught me how technology works behind the screen."
+      },
+      {
+        "tag": "Study",
+        "title": "Computer Science",
+        "text": "University gave me strong foundations in programming, problem solving and the web."
+      },
+      {
+        "tag": "Projects",
+        "title": "Spreadsheets for real businesses",
+        "text": "I started building spreadsheet projects like stock trackers and udhar books that shopkeepers use every day."
+      },
+      {
+        "tag": "Today",
+        "title": "Web developer & project maker",
+        "text": "Now I build websites and business tools that look professional and save time."
+      }
+    ],
+    "goals": [
+      {
+        "title": "Grow as a developer",
+        "text": "Keep learning modern tools and frameworks to build faster, smarter websites."
+      },
+      {
+        "title": "Help businesses go online",
+        "text": "Give small businesses and creators a professional website they are proud of."
+      },
+      {
+        "title": "Make everyday work easier",
+        "text": "Turn paper registers and messy records into simple digital tools that anyone can use."
+      }
+    ]
+  },
+  "services": {
+    "title": "What I can",
+    "titleAccent": "do for you",
+    "subtitle": "From a brand-new website to the spreadsheet that runs your shop. Pick one service or combine them.",
+    "showPrices": true,
+    "currency": "$",
+    "items": [
+      {
+        "id": "web-dev",
+        "icon": "code",
+        "title": "Website Development",
+        "description": "Fast, secure and responsive websites coded from scratch, ready to go live.",
+        "features": [
+          "Business & portfolio websites",
+          "Mobile-friendly on every screen",
+          "Speed & SEO basics included"
+        ],
+        "price": "",
+        "priceLabel": "Starting from"
+      },
+      {
+        "id": "web-design",
+        "icon": "layout",
+        "title": "Website Design",
+        "description": "Modern layouts with a clear look that matches your brand and wins trust.",
+        "features": [
+          "Landing pages & full sites",
+          "Brand colours & typography",
+          "Redesign of old websites"
+        ],
+        "price": "",
+        "priceLabel": "Starting from"
+      },
+      {
+        "id": "sheets",
+        "icon": "sheet",
+        "title": "Spreadsheet Projects",
+        "description": "Excel and Google Sheets that keep your records in order and do the maths for you.",
+        "features": [
+          "Stock & expiry trackers",
+          "Udhar (khata) books & customer ledgers",
+          "Billing, sales & expense sheets"
+        ],
+        "price": "",
+        "priceLabel": "Starting from"
+      }
+    ],
+    "process": [
+      {
+        "title": "Discuss",
+        "text": "We talk about your goals, your audience and your budget."
+      },
+      {
+        "title": "Design",
+        "text": "I create the look and share it with you for feedback."
+      },
+      {
+        "title": "Build",
+        "text": "I build and test everything with care."
+      },
+      {
+        "title": "Launch",
+        "text": "Your project goes live, and I stay available for support."
+      }
+    ],
+    "ctaTitle": "Have a project in mind?",
+    "ctaText": "Tell me about it, and I'll reply with ideas and a quote."
+  },
+  "awards": {
+    "title": "Awards &",
+    "titleAccent": "achievements",
+    "subtitle": "Certificates, awards and milestones along the way.",
+    "items": []
+  },
+  "projects": {
+    "title": "Selected",
+    "titleAccent": "projects",
+    "subtitle": "Websites and spreadsheet projects I've built. Filter by type or search for something specific.",
+    "note": "Sample projects shown for layout. Real client work will replace them.",
+    "items": [
+      {
+        "id": "nova-fitness",
+        "title": "Nova Fitness Website",
+        "category": "web",
+        "image": "assets/img/projects/nova-fitness.svg",
+        "short": "A bold, energetic website for a modern gym.",
+        "description": "A complete website for a fitness studio: class schedules, trainer profiles, membership plans and an easy sign-up. Built to look powerful and load fast on phones.",
+        "client": "Nova Fitness (sample)",
+        "year": "2026",
+        "role": "Design & Development",
+        "tools": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Figma"
+        ],
+        "features": [
+          "Responsive design for every screen",
+          "Class timetable with filters",
+          "Membership plans and sign-up form",
+          "Speed and SEO optimisation"
+        ],
+        "challenge": "The gym's old website looked outdated and was hard to use on phones, so visitors left before checking classes or prices.",
+        "solution": "I designed a bold new look with strong colours and big photos, then built a fast, mobile-first website with a clear timetable, simple membership plans and an easy sign-up form.",
+        "results": [
+          "A modern look that matches the gym's energy",
+          "Class times and prices easy to find on any phone",
+          "A simple path from visit to sign-up"
+        ],
+        "demo": "",
+        "featured": true
+      },
+      {
+        "id": "bloom-cafe",
+        "title": "Bloom Café Landing Page",
+        "category": "web",
+        "image": "assets/img/projects/bloom-cafe.svg",
+        "short": "A warm, inviting landing page for a coffee shop.",
+        "description": "A one-page website for a local café with the menu, opening hours, location map and online table booking. The warm colours match the café inside.",
+        "client": "Bloom Café (sample)",
+        "year": "2026",
+        "role": "Design & Development",
+        "tools": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "features": [
+          "Menu section with categories",
+          "Table booking form",
+          "Google Maps location",
+          "Smooth scroll animations"
+        ],
+        "challenge": "The café had no website, so new customers could not easily find the menu, opening hours or location.",
+        "solution": "I created a warm one-page website with the full menu, opening hours, a map and a table-booking form, styled to feel like the café itself.",
+        "results": [
+          "All key information on one simple page",
+          "Easy table booking from a phone",
+          "A look that feels like visiting the café"
+        ],
+        "demo": "",
+        "featured": false
+      },
+      {
+        "id": "flowly-saas",
+        "title": "Flowly SaaS Website",
+        "category": "web",
+        "image": "assets/img/projects/flowly-saas.svg",
+        "short": "A clean product website for a team productivity app.",
+        "description": "Marketing website for a software startup: feature sections, pricing table, customer logos and a free-trial call to action, designed to turn visitors into sign-ups.",
+        "client": "Flowly (sample)",
+        "year": "2025",
+        "role": "UI Design & Front-end",
+        "tools": [
+          "Figma",
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "features": [
+          "Feature sections with animations",
+          "Pricing table with monthly/yearly switch",
+          "Dark and light themes",
+          "Fully responsive layout"
+        ],
+        "challenge": "The startup needed a website that explains a complex product in a simple way and turns visitors into free-trial users.",
+        "solution": "I planned the page structure in Figma, then built clear feature sections, a pricing table with a monthly/yearly switch and strong call-to-action buttons throughout.",
+        "results": [
+          "The product explained in a few clear sections",
+          "Pricing that is easy to compare",
+          "Calls to action at every key moment"
+        ],
+        "demo": "",
+        "featured": false
+      },
+      {
+        "id": "medical-stock",
+        "title": "Medical Store Stock & Expiry Tracker",
+        "category": "sheets",
+        "image": "assets/img/projects/medical-stock.svg",
+        "short": "Stock, batches and expiry dates for a pharmacy, in one sheet.",
+        "description": "A spreadsheet for a medical store that keeps track of every medicine: quantity, batch number and expiry date. Medicines close to expiry turn red and low stock turns orange, so nothing expires on the shelf.",
+        "client": "City Medical Store (sample)",
+        "year": "2026",
+        "role": "Sheet design & formulas",
+        "tools": [
+          "Google Sheets",
+          "Excel"
+        ],
+        "features": [
+          "Stock list with batch numbers",
+          "Red alert 60 days before expiry",
+          "Low stock warning",
+          "Monthly sales summary"
+        ],
+        "challenge": "The store kept stock in a paper register, so expired medicines were found too late and popular items ran out without warning.",
+        "solution": "I built one simple sheet where the staff enter purchases and sales. Formulas work out the stock, colour the rows by expiry date and show a summary at the top.",
+        "results": [
+          "Expiring medicines are spotted months in advance",
+          "Re-ordering is planned from the low stock list",
+          "The owner sees the month at a glance"
+        ],
+        "demo": "",
+        "video": "",
+        "featured": true
+      },
+      {
+        "id": "shop-udhar",
+        "title": "Shop Udhar (Khata) Book",
+        "category": "sheets",
+        "image": "assets/img/projects/shop-udhar.svg",
+        "short": "A digital udhar khata: who owes what, and since when.",
+        "description": "A customer ledger for a general store. Every udhar and payment is entered once, and the sheet shows each customer's baqi, the total to collect and a ready WhatsApp reminder message.",
+        "client": "Raza General Store (sample)",
+        "year": "2026",
+        "role": "Sheet design & formulas",
+        "tools": [
+          "Google Sheets",
+          "Excel"
+        ],
+        "features": [
+          "Customer-wise udhar and payments",
+          "Automatic baqi and totals",
+          "Ready-made WhatsApp reminder text",
+          "Works on phone and computer"
+        ],
+        "challenge": "The shopkeeper wrote udhar in a notebook. Pages got lost, totals were added by hand and reminders were awkward to send.",
+        "solution": "I made a simple ledger sheet with one row per entry. It adds up every customer's balance by itself and writes a polite reminder that can be sent on WhatsApp.",
+        "results": [
+          "No more lost pages or wrong totals",
+          "The shopkeeper knows exactly how much to collect",
+          "Reminders take seconds instead of minutes"
+        ],
+        "demo": "",
+        "video": "",
+        "featured": true
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What clients",
+    "titleAccent": "say",
+    "subtitle": "Honest feedback from people I've worked with.",
+    "items": []
+  },
+  "contact": {
+    "title": "Let's build something",
+    "titleAccent": "great together.",
+    "lead": "Need a website or a spreadsheet project? Send me a message and tell me about it. I'll get back to you as soon as I can.",
+    "email": "hafizahmed17.30@gmail.com",
+    "whatsapp": "923120156783",
+    "whatsappMessage": "Hi Ahmed! I saw your portfolio and I'd like to talk about a project.",
+    "location": "Remote · Working worldwide",
+    "available": true,
+    "linkedin": "",
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "tiktok": "",
+    "formEndpoint": ""
+  },
+  "footer": {
+    "text": "Web developer & project maker. Websites and spreadsheet projects that help businesses grow."
+  }
+}
